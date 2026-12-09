@@ -136,3 +136,5 @@ Workflow termination, database loss and exhausted compensation retries require o
 Built a Temporal-backed order workflow laboratory with transactional idempotency, persistent dispatch, Saga compensation and OpenTelemetry instrumentation; verified recovery from an actual worker-process crash after a committed payment effect, with automated concurrency and integration tests.
 
 License: [MIT](LICENSE).
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
